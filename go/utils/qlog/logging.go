@@ -50,7 +50,7 @@ func InitTracer(data LogConfig) {
 		fileLoggerConfig := &lumberjack.Logger{
 			Filename:   data.LogPath,
 			MaxSize:    5,
-			MaxBackups: 5,
+			MaxBackups: 100,
 			MaxAge:     28,
 			Compress:   false,
 			LocalTime:  true,
