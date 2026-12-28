@@ -50,4 +50,5 @@ const (
 	PassengerStatusNameMissmatch       = "PassengerStatusNameMissmatch"
 	PassengerStatusInternalError       = "PassengerStatusInternalError"
 	PassengerStatusException           = "PassengerStatusException"
+	PassengerStatusNotAllowed          = "PassengerStatusNotAllowed"
 )
